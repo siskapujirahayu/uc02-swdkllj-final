@@ -1,0 +1,73 @@
+{
+  "target": "total_realisasi_swdkllj",
+  "potential": "total_potensi_swdkllj",
+  "features": [
+    "kode_wilayah",
+    "jumlah_kendaraan_jatuh_tempo",
+    "jumlah_kendaraan_tunggakan",
+    "tarif_rata_rata_swdkllj",
+    "total_potensi_swdkllj",
+    "proporsi_potensi_tunggakan",
+    "jumlah_hari_kerja",
+    "jumlah_hari_libur",
+    "flag_relaksasi_pkb",
+    "flag_program_intensifikasi",
+    "time_index",
+    "month_sin",
+    "month_cos",
+    "flag_akhir_tahun",
+    "lag_1",
+    "lag_2",
+    "lag_3",
+    "lag_6",
+    "lag_12",
+    "rolling_mean_3",
+    "rolling_mean_6",
+    "rasio_realisasi_lag_1"
+  ],
+  "selected_model": "Gradient Boosting",
+  "best_sarima": [
+    "SARIMA_A",
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      12
+    ],
+    "c"
+  ],
+  "best_gb": [
+    "GB_D",
+    {
+      "n_estimators": 200,
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "min_samples_leaf": 5
+    }
+  ],
+  "q_region": {
+    "80": 0.07295599187469963,
+    "95": 0.11066487182456577
+  },
+  "q_national": {
+    "80": 0.03254554705284829,
+    "95": 0.05267113400143709
+  },
+  "seed": 42,
+  "synthetic": true,
+  "anonymized": false,
+  "full_schema": true,
+  "versions": {
+    "scipy": "1.17.0",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.8.0",
+    "statsmodels": "0.14.6",
+    "joblib": "1.5.3"
+  }
+}
